@@ -171,7 +171,7 @@ export default function Hero() {
             >
               <video
                 ref={videoRef}
-                src="/assets/hen-cycle.mp4"
+                src={`${import.meta.env.BASE_URL}assets/hen-cycle.mp4`}
                 autoPlay
                 muted
                 playsInline
